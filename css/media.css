@@ -1,0 +1,31 @@
+
+@media (min-width: 0px) and (max-width: 992px) {  
+      .nav-link {
+    font-size: 12px;
+} 
+ .book p, .rotate p, .gear p, .profile p{
+    display: block !important;
+ }
+ .icon-resp{
+    flex-direction: column;
+    row-gap: 20px;
+  align-items: flex-start !important;
+}
+ .header{
+    margin-bottom: 10px;
+ }
+ .decoration-border{
+    border-top: 1px solid rgb(252, 226, 177);
+    padding-top: 10px;
+ }
+
+.details h2 {
+    font-size: 26px;
+}
+
+.short {
+    font-size: 16px;
+}
+ }
+
+

@@ -1,0 +1,344 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    ;
+    background-color: #FFFBEA;
+}
+
+:root {
+    --main-color: #FE4525;
+    --seconf-color: #6a7282;
+}
+
+.icon-form {
+    width: 50px;
+    height: 50px;
+    background-color: var(--main-color);
+    color: white;
+    border-radius: 50%;
+    box-shadow: 1px 1px 5px rgba(0, 0, 0, 0.303);
+}
+
+
+.h1-form {
+    font-size: 24px;
+    font-weight: 700;
+}
+.responsive-p{
+font-weight: 400;
+}
+.p-form {
+    color: var(--seconf-color);
+    font-size: 14px;
+    font-weight: 400;
+}
+.navbar-toggler:focus{
+    box-shadow: none;
+}
+
+.navbar-toggler {
+  
+    border: 0;
+}
+.shadow-nav {
+    box-shadow: 0px 0px 5px #e3a49f90;
+}
+
+.chef {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    border: 1px solid var(--main-color);
+}
+
+.cursor {
+    cursor: pointer;
+}
+
+.nav-icon {
+    transition: color .2s;
+}
+
+.nav-icon:hover {
+    color: var(--main-color);
+}
+
+.tabs{
+    height: 600px;
+    overflow-x: hidden;
+    overflow-y: auto;
+    scrollbar-color:#ffe0e0 transparent;
+    scrollbar-width: thin;
+}
+
+.tabs-2{
+    height: 320px;
+     overflow-x: hidden;
+    overflow-y: auto;
+    scrollbar-color:#ffe0e0 transparent;
+    scrollbar-width: thin;
+
+}
+
+.img {
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    object-position: center;
+    overflow: hidden;
+}
+
+.review {
+    top: 5%;
+    left: 5%;
+    background-color: white;
+    border-radius: 100vh;
+
+}
+
+.review .p-review {
+    font-weight: 600;
+}
+
+.review .p2-review {
+    font-size: 14px;
+    font-weight: 400;
+    color: #6a7282;
+}
+
+.desc {
+    width: 80%;
+    bottom: 5%;
+left: 50%;
+transform: translateX(-50%);    white-space: nowrap;
+
+}
+
+.desc-1 .p1-desc {
+    font-size: 14px;
+    font-weight: 400;
+    color: #6a7282;
+}
+
+.desc-1 .p2-desc {
+    font-weight: 700;
+}
+
+.easy {
+    color: #008236;
+    background-color: #DBFCE7;
+    font-size: 12px;
+    font-weight: 600;
+
+}
+
+.american {
+    color: #144AE9;
+    background-color: #DBEAFE;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.details h2 {
+    font-size: 36px;
+    font-weight: 700;
+}
+
+.bookmark,
+.nodes {
+    width: 40px;
+    height: 40px;
+    border-radius: 10px;
+    background-color: #FFEDD4;
+    transition: background-color 0.2s;
+}
+
+.bookmark:hover,
+.nodes:hover {
+    background-color: #FFD6A7;
+}
+
+.short {
+    color: #4a5565;
+    font-weight: 400;
+    font-size: 18px;
+}
+
+.ingredients {
+    background-color: #FFF9EC;
+    border-radius: 20px;
+}
+
+.first-nbre {
+    background-color: var(--main-color);
+    color: white;
+    font-size: 12px;
+    font-weight: 700;
+    width: 20px;
+    height: 20px;
+}
+
+.first-p {
+    font-weight: 400;
+    color: #364153;
+}
+
+.nav-pills .nav-link.active,
+.nav-pills .show>.nav-link {
+    color: var(--main-color);
+    background-color: transparent;
+    border-bottom: 2px solid var(--main-color);
+}
+
+.nav-link:focus,
+.nav-link:hover {
+    color: #364153;
+}
+
+.nav-link {
+    font-weight: 600;
+    color: var(--seconf-color);
+
+}
+
+.nav-pills .nav-link {
+    border-radius: 0;
+}
+
+.nav-pills {
+    padding-bottom: 15px;
+    border-bottom: 1px rgb(231, 231, 231) solid;
+}
+
+.tab-content {
+    padding-bottom: 30px;
+    border-bottom: 1px rgb(231, 231, 231) solid;
+}
+
+.nav {
+    align-items: center;
+    justify-content: space-around;
+    flex-wrap: nowrap;
+    white-space: nowrap;
+}
+
+
+.inst-nbre {
+    color: white;
+    background-color: #FF6900;
+    border-radius: 10px;
+    font-size: 20px;
+    font-weight: 700;
+    width: 40px;
+    height: 40px;
+}
+
+.instructions p {
+    font-weight: 400;
+    color: #364153;
+}
+
+.orange {
+    color: #F54900;
+    background-color: #FFEDD4;
+}
+
+.blue {
+    color: #155DFC;
+    background-color: #DBEAFE;
+}
+
+.yellow {
+    color: #D08700;
+    background-color: #FEF9C2;
+}
+
+.red {
+    color: #E7000B;
+    background-color: #FFE2E2;
+}
+
+.green {
+    color: #00A63E;
+    background-color: #DBFCE7;
+}
+
+.pink {
+    color: #E60076;
+    background-color: #FCE7F3;
+}
+
+.cal-icon {
+    width: 40px;
+    height: 40px;
+    border-radius: 10px;
+}
+
+.calories p {
+    font-weight: 400;
+}
+
+.cal-nbre {
+    font-weight: 700;
+}
+
+.nutrition {
+    background-color: #F9FAFB;
+    border-radius: 10px;
+}
+
+.chef-tips p {
+    font-weight: 400;
+    color: #364153;
+
+
+}
+
+.chef-tips {
+    background-color: #FFFBEB;
+    border-radius: 10px;
+    border-left: 5px var(--main-color) solid;
+}
+
+.chef-icon-tips {
+    width: 20px;
+    height: 20px;
+    color: white;
+    background-color: var(--main-color);
+    border-radius: 50%;
+}
+
+.try {
+    background: linear-gradient(-90deg, #FB2E35, #FF6900);
+    border: none;
+    color: white;
+    font-weight: 600;
+    border-radius: 10px;
+    transition: all 0.2s;
+}
+
+.try:hover {
+    background: linear-gradient(-90deg, #E70008, #F44600);
+    transform: scale(1.05);
+    box-shadow: 2px 2px 5px rgb(211, 211, 211);
+}
+
+.note .note-p1 {
+    font-weight: 600;
+    color: #9f0712;
+
+
+}
+
+.note .note-p2{
+    font-size: 14px;
+    font-weight: 400;
+    color: #e7000b;
+
+
+}
+
+.note {
+    background-color: #FEF2F2;
+    border-radius: 10px;
+    border-left: 5px #FB2C36 solid;
+}
