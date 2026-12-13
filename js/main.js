@@ -175,7 +175,7 @@ var recipe = [
 ];
 
 
-window.onload = displayRandomRecipe(); //???
+window.onload = displayRandomRecipe(); 
 function displayRandomRecipe() {
     console.log(`clicked`);
 
